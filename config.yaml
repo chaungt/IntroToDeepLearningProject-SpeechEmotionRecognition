@@ -1,0 +1,25 @@
+
+seed: 42
+
+sample_rate: 16000
+duration: 3.5
+
+n_mels: 64
+n_mfcc: 40
+n_fft: 400
+hop_length: 160
+
+freq_mask_param: 4
+time_mask_param: 8
+
+batch_size: 16
+epochs: 80
+learning_rate: 0.00025
+weight_decay: 0.0004
+patience: 8
+num_workers: 0
+
+dropout: 0.45
+label_smoothing: 0.02
+gradient_clip: 1.0
+
